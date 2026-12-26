@@ -9,7 +9,7 @@
 A Claude **skill**, method notes and small tools for family-history research in the
 Lithuanian State Historical Archives (LVIA): metric books, revision lists (*revizijos*),
 parishioner lists, premarital exams — as published on
-[EAIS](https://eais.archyvai.lt) and [epaveldas.lt](https://www.epaveldas.lt).
+[EAIS](https://eais.archyvai.lt), [epaveldas.lt](https://www.epaveldas.lt) and, for some books, [FamilySearch](https://www.familysearch.org).
 
 ### What's inside
 | Path | What it is |
@@ -47,7 +47,7 @@ the archive records themselves belong to LVIA — follow the terms on EAIS and e
 Claude **įgūdis** (skill), metodikos aprašai ir nedideli įrankiai giminės istorijos tyrimams
 Lietuvos valstybės istorijos archyvo (LVIA) šaltiniuose: metrikų knygose, revizijose,
 parapijiečių sąrašuose, priešsantuokinėse apklausose — tokiuose, kokie paskelbti
-[EAIS](https://eais.archyvai.lt) ir [epaveldas.lt](https://www.epaveldas.lt).
+[EAIS](https://eais.archyvai.lt), [epaveldas.lt](https://www.epaveldas.lt) ir, kai kurių knygų atveju, [FamilySearch](https://www.familysearch.org).
 
 ### Kas viduje
 | Kelias | Kas tai |
